@@ -8,6 +8,9 @@ The bezier maths namespace has functions to evaluate and operate on bezier curve
 The evaluations use De-Casteljau scheme.
 The quadratic volume has SIMD optimized functions for much faster evaluation.
 
+### Geometry algorithms
+In addition to bezier there are some geometric classes with algorithms such as intersection tests(line, triangles), bounding box tests, barycentric computation, triangulations(cube, sphere) etc
+
 ### Fixed Form Deformations(FFD)
 The basic idea behind these deformations is to place the polygons inside a volume(trivariate-bezier) and deform the space rather than the polygons directly.
 This turns out to be much simpler as manipulating bezier control points is quite easy. Once the volume is deformed all we have to do is map(evaluate) the ploygon data to new deformed space. 
