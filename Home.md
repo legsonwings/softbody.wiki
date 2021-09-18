@@ -16,7 +16,7 @@ The basic idea behind these deformations is to place the polygons inside a volum
 This turns out to be much simpler as manipulating bezier control points is quite easy. Once the volume is deformed all we have to do is map(evaluate) the ploygon data to new deformed space. 
 
 ### Collisions
-All of the polygons are triangulated spheres. Collision involves testing the bounding boxes followed by testing triangle bounds and finally doing tri-tri intersections. A complete solution to tri-tri intersection is found and the resulting line segments clustered to form multiple contact points shared by two ffd objects. After this all we have to do is apply impulse at the control points based on the contacts. Impulse is also applied to the whole object.
+All of the polygons are triangulated spheres. Collision involves testing the bounding boxes followed by testing triangle bounds and finally doing tri-tri intersections. A complete solution to tri-tri intersection is found and the resulting line segments clustered to form multiple contact points shared by two ffd objects. After this all we have to do is apply impulse at the control points based on the contacts. Impulse is also applied to the whole object. Control points are connected to the center using springs so they will settle at rest position eventually.
 
 ### join
 Join is a class that allows iteration of a sequence of containers storing heterogenous types using a base pointer. This is handy with range based loops because of its much nicer syntax to avoid code duplication.
