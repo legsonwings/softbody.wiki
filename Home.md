@@ -9,7 +9,7 @@ The evaluations use De-Casteljau scheme.
 The quadratic volume has SIMD optimized functions for much faster evaluation.
 
 ### Geometry algorithms
-In addition to bezier there are some geometric classes with algorithms such as intersection tests(line, triangles), bounding box tests, barycentric computation, triangulations(cube, sphere) etc
+In addition to bezier there are some geometry classes with algorithms such as intersection tests(line, triangles), bounding box tests, barycentric computation, triangulations(cube, sphere) etc
 
 ### Fixed Form Deformations(FFD)
 The basic idea behind these deformations is to place the polygons inside a volume(trivariate-bezier) and deform the space rather than the polygons directly.
