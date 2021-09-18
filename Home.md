@@ -1,3 +1,3 @@
-# Softbody
-Demo showcasing simulating and rendering deformables using free from deformations
-Needs C++20. There are few AVX2 optimizations so ideally it should be compiled with /arch:AVX2. 
+# Softbody Demo
+Demo showcasing simulation and rendering of deformables using free from deformations.
+Deformations are based on Free-Form Deformation of Solid Geometric Models[Sederberg 86].
