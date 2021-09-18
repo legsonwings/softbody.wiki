@@ -19,5 +19,11 @@ This turns out to be much simpler as manipulating bezier control points is quite
 ### Collisions
 All of the polygons are triangulated spheres. Collision involves testing the bounding boxes followed by testing triangle bounds and finally doing tri-tri intersections. A complete solution to tri-tri intersection is found and the resulting line segments clustered to form multiple contact points shared by two ffd objects. After this all we have to do is apply impulse at the control points based on the contacts. Impulse is also applied to the whole object. Control points are connected to the center using springs so they will settle at rest position eventually.
 
-### join
+### stdx 
+stdx is a namespace containing useful functions that could have been a part of a general language utility library, though it has some constructs such as  hypercubeidx which are a bit more geometric in nature.
+
+join
 Join is a class that allows iteration of a sequence of containers storing heterogenous types using a base pointer. This is handy with range based loops because of its much nicer syntax to avoid code duplication.
+
+triidx and hypercubeidx
+triidx represents a index into a triangular array and hypercubeidx represents index into a n-d array(square). Hypercube index can represent arbitrary dimensions and degree.
