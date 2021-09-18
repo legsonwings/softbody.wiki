@@ -8,6 +8,9 @@ The bezier maths namespace has functions to evaluate and operate on bezier curve
 The evaluations use De-Casteljau scheme.
 The quadratic volume has SIMD optimized functions for much faster evaluation.
 
-### Fixed Form Deformations
+### Fixed Form Deformations(FFD)
 The basic idea behind these deformations is to place the polygons inside a volume(trivariate-bezier) and deform the space rather than the polygons directly.
-This turns out to be much simpler as manipulating bezier control points is quite easy. Once the volume is deformed all we have to do is map(evaluate) the ploygon data to new deformed space.
+This turns out to be much simpler as manipulating bezier control points is quite easy. Once the volume is deformed all we have to do is map(evaluate) the ploygon data to new deformed space. 
+
+### Collisions
+All of the polygons are triangulated spheres. Collision involves testing the bounding boxes followed by testing triangle bounds and finally doing tri-tri intersections. A complete solution to tri-tri intersection is found and the resulting line segments clustered to form multiple contact points shared by two ffd objects. After this all we have to do is apply impulse at the control points based on the contacts. Impulse is also applied to the whole object.
