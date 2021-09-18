@@ -4,6 +4,8 @@ Deformations are based on "Free-Form Deformation of Solid Geometric Models[Seder
 It uses DirectX12 mesh shaders along with C++20 and AVX2 intrinsics so it should be compiled using /arch:AVX2.
 I have attemped to use C++20 modules in the project though at the time, IDE support for modules was minimal which made it quite unappealing to convert the rest of the code to modules.
 
+![](https://github.com/legsonwings/softbody/blob/main/bezballs.PNG)
+
 ## Highlights
 ### Bezier Library
 The bezier maths namespace has functions to evaluate and operate on bezier curves, surfaces(triangular and tensor), volumes(tensor) of arbitrary degree.
