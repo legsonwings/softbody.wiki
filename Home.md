@@ -21,10 +21,14 @@ All of the polygons are triangulated spheres. Collision involves testing the bou
 
 ## Documentation
 ### stdx  
-stdx is a namespace containing useful functions that could have been a part of a general language utility library, though it has some constructs such as  hypercubeidx which are a bit more geometric in nature.
+stdx is a namespace containing useful functions that could have been a part of a general language utility library.
 
 join  
 Join is a class that allows iteration of a sequence of containers storing heterogenous types using a base pointer. This is handy with range based loops because of its much nicer syntax to avoid code duplication.
 
 triidx and hypercubeidx  
 triidx represents a index into a triangular array and hypercubeidx represents index into a n-d array(square). Hypercube index can represent arbitrary dimensions and degree.
+
+ext  
+ext allows extension of objects. It stores two objects of specified types.
+The base object can be used/accessed more naturally than with a std::pair, which makes this a convenient option in some cases.
