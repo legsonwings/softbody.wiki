@@ -30,10 +30,10 @@ All of the polygons are triangulated spheres. Collision involves testing the bou
 ### beziermaths
 Bezier maths has structures for curve, surfaces and volume. These are minimal in nature and only store control nets.
 
-_decasteljau  _
+_decasteljau_  
 This class contains functions that can be used to subdivide a bezier geometry. This is used by evaluations of beziers of arbitrary degree, though these evaluations can be optimized if degree is fixed.
 
-_evaluate  _
+_evaluate_  
 evaluate family of functions use decasteljau for the most part to evaluate points and normals at a parametric coordinate.
 
 _degree elevation_  
@@ -42,7 +42,7 @@ The function elevate can be used to elevate the degree of a given triangular pat
 ### stdx  
 stdx is a namespace containing useful functions that could have been a part of a general language utility library.
 
-_join  _
+_join_  
 Join is a class that allows iteration of a sequence of containers storing heterogenous types using a base pointer. This is handy with range based loops because of its much nicer syntax to avoid code duplication.
 
 _triidx and hypercubeidx_  
