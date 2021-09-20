@@ -1,8 +1,10 @@
 # Softbody Demo
 Demo showcasing simulation and rendering of deformables using free from deformations.
 Deformations are based on "Free-Form Deformation of Solid Geometric Models[Sederberg 86]".
+
 It uses DirectX12 mesh shaders along with C++20 and AVX2 intrinsics so it should be compiled using /arch:AVX2.
 I have attemped to use C++20 modules in the project though at the time, IDE support for modules was minimal which made it quite unappealing to convert the rest of the code to modules.
+Note : The main goal was to have as much simple code as possible and avoiding any optimizations that would significantly complicate things including storing indices instead of duplicate vertexes.
 
 ![](https://github.com/legsonwings/softbody/blob/main/bezballs.PNG)
 
