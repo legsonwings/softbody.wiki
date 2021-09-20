@@ -26,6 +26,13 @@ This turns out to be much simpler as manipulating bezier control points is quite
 All of the polygons are triangulated spheres. Collision involves testing the bounding boxes followed by testing triangle bounds and finally doing tri-tri intersections. A complete solution to tri-tri intersection is found and the resulting line segments clustered to form multiple contact points shared by two ffd objects. After this all we have to do is apply impulse at the control points based on the contacts. Impulse is also applied to the whole object. Control points are connected to the center using springs so they will settle at rest position eventually.
 
 ## Documentation
+
+### beziermaths
+Bezier maths has structures for curve, surfaces and volume. These are minimal in nature and only store control nets.
+
+decasteljau
+This class contains functions that can be used to subdivide a bezier geometry. This is used by evaluations of beziers of arbitrary degree, though these evaluations can be optimized if degree is fixed.
+
 ### stdx  
 stdx is a namespace containing useful functions that could have been a part of a general language utility library.
 
