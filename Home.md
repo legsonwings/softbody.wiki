@@ -1,5 +1,5 @@
 # Softbody Demo
-Demo showcasing simulation and rendering of deformables using free from deformations.
+This is a demo showcasing simulation and rendering of deformables using free from deformations.
 Deformations are based on "Free-Form Deformation of Solid Geometric Models[Sederberg 86]".
 
 It uses DirectX12 mesh shaders along with C++20 and AVX2 intrinsics so it should be compiled using /arch:AVX2.
