@@ -30,24 +30,24 @@ All of the polygons are triangulated spheres. Collision involves testing the bou
 ### beziermaths
 Bezier maths has structures for curve, surfaces and volume. These are minimal in nature and only store control nets.
 
-decasteljau  
+_decasteljau  _
 This class contains functions that can be used to subdivide a bezier geometry. This is used by evaluations of beziers of arbitrary degree, though these evaluations can be optimized if degree is fixed.
 
-evaluate  
+_evaluate  _
 evaluate family of functions use decasteljau for the most part to evaluate points and normals at a parametric coordinate.
 
-degree elevation  
+_degree elevation_  
 The function elevate can be used to elevate the degree of a given triangular patch. Elevation functions for other constructs should be straightforward to implement.
 
 ### stdx  
 stdx is a namespace containing useful functions that could have been a part of a general language utility library.
 
-join  
+_join  _
 Join is a class that allows iteration of a sequence of containers storing heterogenous types using a base pointer. This is handy with range based loops because of its much nicer syntax to avoid code duplication.
 
-triidx and hypercubeidx  
+_triidx and hypercubeidx_  
 triidx represents a index into a triangular array and hypercubeidx represents index into a n-d array(square). Hypercube index can represent arbitrary dimensions and degree.
 
-ext  
+_ext_  
 ext allows extension of objects. It stores two objects of specified types.
 The base object can be used/accessed more naturally than with a std::pair, which makes this a convenient option in some cases.
