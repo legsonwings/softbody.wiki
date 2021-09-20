@@ -30,8 +30,14 @@ All of the polygons are triangulated spheres. Collision involves testing the bou
 ### beziermaths
 Bezier maths has structures for curve, surfaces and volume. These are minimal in nature and only store control nets.
 
-decasteljau
+decasteljau  
 This class contains functions that can be used to subdivide a bezier geometry. This is used by evaluations of beziers of arbitrary degree, though these evaluations can be optimized if degree is fixed.
+
+evaluate  
+evaluate family of functions use decasteljau for the most part to evaluate points and normals at a parametric coordinate.
+
+degree elevation  
+The function elevate can be used to elevate the degree of a given triangular patch. Elevation functions for other constructs should be straightforward to implement.
 
 ### stdx  
 stdx is a namespace containing useful functions that could have been a part of a general language utility library.
