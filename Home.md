@@ -9,7 +9,7 @@ Note : One of the main goal is to keep things as simple as possible and avoid an
 
 ![](https://github.com/legsonwings/softbody/blob/main/bezballs.PNG)
 
-## Highlights
+## Content
 ### Bezier Library
 The bezier maths namespace has functions to evaluate and operate on bezier curves, surfaces(triangular and tensor), volumes(tensor) of arbitrary degree.
 The evaluations use De-Casteljau scheme.
