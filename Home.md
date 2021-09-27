@@ -34,7 +34,7 @@ _decasteljau_
 This class contains functions that can be used to subdivide a bezier geometry. This is used by evaluations of beziers of arbitrary degree, though these evaluations can be optimized if degree is fixed.
 
 _evaluate_  
-evaluate family of functions use decasteljau for the most part to evaluate points and normals at a parametric coordinate.
+evaluate family of functions use decasteljau for the most part to evaluate points and normals at parametric coordinates.
 
 _degree elevation_  
 The function elevate can be used to elevate the degree of a given triangular patch. Elevation functions for other constructs should be straightforward to implement.
