@@ -18,8 +18,8 @@ stdx is a namespace containing useful functions that could have been a part of a
 _join_  
 Join is a class that allows iteration of a sequence of containers storing heterogenous types using a base pointer. This is handy with range based loops because of its much nicer syntax to avoid code duplication.
 
-_triidx and hypercubeidx_  
-triidx represents a index into a triangular array and hypercubeidx represents index into a n-d array(square). Hypercube index can represent arbitrary dimensions and degree.
+_triidx and grididx_  
+triidx represents a index into a triangular array and grididx represents index into a n-d array(square). Grid index can represent arbitrary dimensions and degree.
 
 _ext_  
 ext allows extension of objects. It stores two objects of specified types.
